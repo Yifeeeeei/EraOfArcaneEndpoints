@@ -1,8 +1,8 @@
 {
   "type": "desktop-update-v1",
   "platform": "win32-x64",
-  "version": "1.0.8",
-  "url": "https://github.com/Yifeeeeei/EraOfArcaneGame/releases/download/desktop-v1.0.8/EraOfArcane-Windows-x64.zip",
-  "sha256": "215e4f871abc98dec7d13b1d0c638dec05ac4293a7faec301d19ed345e7de04c",
-  "signature": "Vh8P2ft2bTlAhHCZPMna7sioqGvY1JE7UgawKqu0/dxhcHrHVZ/bYXxBbj/sUJV2CI34zr+g1nJ1VvA3gcTKAA=="
+  "version": "1.0.9",
+  "url": "https://github.com/Yifeeeeei/EraOfArcaneGame/releases/download/desktop-v1.0.9/EraOfArcane-Windows-x64.zip",
+  "sha256": "26fd5cf96eab3af301bab09b9d214e4978e9fd0b1b68ca0289f9146353b920ea",
+  "signature": "tA7GZTPIGz2eoW+V4/5Cfmswx5/G5AoIw5pZhHHVmzRcqQtKhwE5XNV4WbjAn9KfpCRQ9LzpRznF/QbLirKGCQ=="
 }
