@@ -1,8 +1,8 @@
 {
   "type": "desktop-update-v1",
   "platform": "darwin-arm64",
-  "version": "1.0.7",
-  "url": "https://github.com/Yifeeeeei/EraOfArcaneGame/releases/download/desktop-v1.0.7/EraOfArcane-macOS-arm64.zip",
-  "sha256": "bbd1a6103e31ef75cd6d7650bc106662bd24580617116b8516b404ed6e75d06a",
-  "signature": "yx01OYWb6/9hPNrV6g90erECArjXs4/Ogdnaf7YnrlozcfXJ8tVreTNCOJh2hIXFaMD+2f+ieuGVWyWNhkSPBA=="
+  "version": "1.0.11",
+  "url": "https://github.com/Yifeeeeei/EraOfArcaneGame/releases/download/desktop-v1.0.11/EraOfArcane-macOS-arm64.zip",
+  "sha256": "985b0a23fdec7ccb0a7aa37d07f36188a8a1ab62a2146c71dcdaf29dc9413c0a",
+  "signature": "2EYwdNTrii/8OMrTyMCLM4JO3YKPHehvS5taphUOtlyCQWfasB9xerzpH3usyi9z1sPuYubDojkb/sDhEeECDw=="
 }
